@@ -1,123 +1,111 @@
 <p align="center">
-  <img src="./assets/header-full.svg" width="100%" alt="header"/>
+  <img src="./assets/new/header.svg" width="100%" alt="Aziretzz: cross-platform mobile and full-stack developer"/>
 </p>
 
-<!-- 🕸 Аватар с декорацией -->
+<!-- TODO: впиши свои контакты и убери эти комментарии, чтобы кнопки появились
 <p align="center">
-  <img src="./assets/avatar.svg" width="230" alt="avatar"/>
+  <a href="https://t.me/USERNAME"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="mailto:EMAIL"><img src="https://img.shields.io/badge/Email-E5484D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 </p>
+-->
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=40&pause=900&color=C41E3A&center=true&vCenter=true&width=460&height=80&lines=Aziretzz;Kotlin+Multiplatform+Developer;Flutter+Developer;React+Native+Developer;one+codebase.+two+platforms.+no+mercy." alt="Typing SVG"/>
-</p>
+## Hi, I'm a cross-platform developer 👋
 
-<p align="center">
-  <img src="https://img.shields.io/badge/KMP_Developer-0D0D0D?style=for-the-badge&logo=kotlin&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter_Developer-0D0D0D?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React_Native_Developer-0D0D0D?style=for-the-badge&logo=react&logoColor=white"/>
-</p>
+I build mobile apps with **Flutter** and **Kotlin Multiplatform**, and web products with **Next.js** and **Django**.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aziretzz&color=8B0000&style=flat-square&label=souls+visited"/>
-</p>
+- **Whole product, not just screens.** Mobile app, website, admin panel, API and deployment.
+- **Architecture that survives growth.** Clean Architecture, tested business logic, shared core between apps.
+- **I explain what I build.** I also teach Flutter and Dart.
 
-<p align="center"><img src="./assets/divider-web.svg" width="100%"/></p>
+## Featured projects
 
-<img src="./assets/spider-hang.svg" align="right" width="50" alt=""/>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/new/sbtest.svg" width="100%" alt="SB Test"/>
+      <p><b>Online exams with proctoring.</b> One Kotlin codebase for Android, iOS, desktop and web, with its own Ktor server and admin panel.</p>
+      <p><code>Compose Multiplatform</code> <code>Ktor</code> <code>PostgreSQL</code> <code>ML Kit</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/new/baytur.svg" width="100%" alt="Baytur"/>
+      <p><b>Three apps for one resort group:</b> Issyk-Kul, Suusamyr and The Spa. Points, QR, booking, push and a cashier mode. 700+ automated tests.</p>
+      <p><code>Flutter</code> <code>Riverpod</code> <code>WebSocket</code> <code>Firebase</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="./assets/new/greenbonus.svg" width="100%" alt="Green Bonus"/>
+      <p><b>Bonuses for recycling plastic.</b> Map of collection points, QR scanner, wallet, friends and a leaderboard.</p>
+      <p><code>Flutter</code> <code>BLoC</code> <code>GetIt</code> <code>Maps</code></p>
+    </td>
+    <td valign="top">
+      <img src="./assets/new/kelechek.svg" width="100%" alt="Kelechek"/>
+      <p><b>Grocery store with home delivery.</b> Catalog, cart, addresses, orders and payments.</p>
+      <p><code>Flutter</code> <code>Riverpod</code> <code>Dio</code> <code>Clean Architecture</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="./assets/new/sbmenu.svg" width="100%" alt="SB Menu"/>
+      <p><b>Restaurant in a QR code.</b> Guests open the menu at the table, order, split the bill and book. Staff see it live.</p>
+      <p><code>Next.js</code> <code>Django</code> <code>WebSocket</code> <code>Redis</code></p>
+    </td>
+    <td valign="top">
+      <img src="./assets/new/sinteza.svg" width="100%" alt="Sinteza"/>
+      <p><b>One subscription for many AI models.</b> Text, images, video and audio with shared credits.</p>
+      <p><code>Next.js</code> <code>Django</code> <code>Celery</code> <code>PostgreSQL</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="./assets/new/beiman.svg" width="100%" alt="Beiman Wear"/>
+      <p><b>Retro football clothing store.</b> Three languages, three currencies, CDEK pickup points and an admin panel with reports.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Drizzle</code> <code>PostgreSQL</code></p>
+    </td>
+    <td valign="top">
+      <img src="./assets/new/asman.svg" width="100%" alt="Asman Tourism"/>
+      <p><b>Small-group and private tours</b> across five Central Asian countries.</p>
+      <p><code>Django</code> <code>JavaScript</code> <code>PostgreSQL</code> <code>Docker</code></p>
+    </td>
+  </tr>
+</table>
 
-## <img src="./assets/skull.svg" width="26" align="top"/> Hi there
+## More work
 
-- <img src="./assets/phone.svg" width="18" align="top"/> I'm a **Middle Cross-Platform Developer**
-- <img src="./assets/phones.svg" width="18" align="top"/> I work with **Kotlin Multiplatform**, **Flutter** and **React Native**
-- <img src="./assets/code.svg" width="18" align="top"/> Always enjoying clean code and cool architecture
-- <img src="./assets/handshake.svg" width="18" align="top"/> Always open to cool projects & collabs
+| Project | What it is | Built with |
+|---|---|---|
+| **Baiel CRM** | Mobile CRM for business workflows | Kotlin Multiplatform, Ktor, Koin |
+| **Geraiz Brand** | Online store for a women's clothing brand | Next.js, Django |
+| **Busya Shop** | Lingerie store with a bra-fitting calculator, in progress | Next.js, Django |
+| **Invites** | Online invitations with an editor | JavaScript, PHP |
+| **Bashatman** | Website for a marketing agency | HTML, CSS, JavaScript |
+| **Logotamga** | Website for a stamp and print shop | HTML, CSS, JavaScript |
+| **SBA IT Studio** | Studio website in three languages | HTML, CSS, JavaScript |
+| [**Portfolio**](https://aziretzz.github.io) | My personal page | HTML, CSS |
 
+> Most of this code is private client work. I'm happy to walk you through the architecture on a call.
 
-<p align="center">
-  <img src="./anime1.png" width="45%" alt=""/>
-</p>
-
-
-<p align="center">
-  <img src="./anime2.png" width="30%" alt=""/>
-  <img src="./anime3.png" width="30%" alt=""/>
-  <img src="./anime4.png" width="30%" alt=""/>
-</p>
-
-<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
-
-## <img src="./assets/cross.svg" width="26" align="top"/> Featured Projects & Works
-
-### <img src="https://skillicons.dev/icons?i=kotlin" width="22"/> Kotlin Multiplatform <img src="./assets/cat.svg" height="34" align="top"/>
-* **Proctoring System SB Test** — A proctoring system for online testing and examinations.
-* **CRM System Baiel** — A CRM system designed to automate business workflows.
-
-### <img src="https://skillicons.dev/icons?i=flutter" width="22"/> Flutter <img src="./assets/bat.svg" height="30" align="top"/>
-* **Baytur Issyk-Kul** — A mobile application for a resort hotel and spa complex on Lake Issyk-Kul.
-* **Baytur Suusamyr** — An app for a mountain ski resort and traditional kumis health retreat in Suusamyr.
-* **Green bonus** — An eco-friendly application aimed at collecting and recycling plastic waste.
-
-### <img src="https://skillicons.dev/icons?i=react" width="22"/> React Native <img src="./assets/cat.svg" height="34" align="top"/>
-* **Sinteza** — An all-in-one AI generator web service platform (video, image, voice generation).
-* **SB Menu** — A digital ecosystem and app built for restaurants and the food service industry.
-* **Beiman Wear** — A modern branded clothing online store.
-
-### <img src="https://skillicons.dev/icons?i=js" width="22"/> JavaScript <img src="./assets/bat.svg" height="30" align="top"/>
-* **Asman Tourism** — A tourism website designed for travel discovery and bookings.
-
-<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
-
-## <img src="./assets/chain.svg" width="26" align="top"/> Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,flutter,dart,react,ts,js,androidstudio,swift,firebase,git,figma&theme=dark&perline=11"/>
-</p>
-
-
-<p align="center">
-  <img src="./anime6.png" width="30%" alt=""/>
-  <img src="./anime5.png" width="30%" alt=""/>
-  <img src="./anime7.png" width="30%" alt=""/>
-</p>
-
-<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
-
-<img src="./assets/spider-hang.svg" align="right" width="50" alt=""/>
-
-## <img src="./assets/web.svg" width="26" align="top"/> GitHub stats
-
-<br clear="right"/>
-
-
-<p align="center">
-  <img src="./anime8.png" width="24%" alt=""/>
-  <img src="https://streak-stats.demolab.com?user=Aziretzz&hide_border=true&background=0D0D0D&ring=8B0000&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BBBBBB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777&stroke=333333" width="48%"/>
-  <img src="./anime9.png" width="24%" alt=""/>
-</p>
-
-<!-- 🐍 Змейка из вкладов (обновляется сама каждые 12 часов) -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Aziretzz/Aziretzz/output/snake.svg" width="100%" alt="snake"/>
-</p>
-
-<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
-
+## Tech stack
 
 <p align="center">
-  <img src="./anime10.png" width="40%" alt=""/>
-  <img src="./anime11.png" width="40%" alt=""/>
+  <img src="https://skillicons.dev/icons?i=kotlin,flutter,dart,swift,androidstudio,firebase,ts,react,nextjs,python,django,postgres,redis,docker,git,figma&theme=dark&perline=8" alt="Kotlin, Flutter, Dart, Swift, Android Studio, Firebase, TypeScript, React, Next.js, Python, Django, PostgreSQL, Redis, Docker, Git, Figma"/>
 </p>
+
+<details>
+<summary><b>🇷🇺 Коротко по-русски</b></summary>
+<br/>
+
+Кроссплатформенный разработчик. Делаю мобильные приложения на **Flutter** и **Kotlin Multiplatform**, сайты и серверы на **Next.js** и **Django**.
+
+- Делаю продукт целиком: приложение, сайт, админка, API и запуск на сервере.
+- Пишу на Clean Architecture и покрываю логику тестами.
+- Преподаю Flutter и Dart.
+
+Большая часть кода закрыта, потому что это заказные проекты. Архитектуру покажу на созвоне.
+
+</details>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=40&duration=2500&pause=800&color=C41E3A&center=true&vCenter=true&width=460&height=80&lines=thanks+for+visiting;stay+weird" alt=""/>
+  <img src="https://raw.githubusercontent.com/Aziretzz/Aziretzz/output/snake.svg" width="100%" alt="Contribution snake"/>
 </p>
-
-<!-- 🕯 Цитаты — сменяются по очереди -->
-<p align="center">
-  <img src="./assets/quote.svg" width="90%" alt="quote"/>
-</p>
-
-<p align="center">
-  <img src="./assets/footer-full.svg" width="100%" alt="footer"/>
-</p>
-
